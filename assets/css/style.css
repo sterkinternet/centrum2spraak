@@ -1996,3 +1996,194 @@ button:focus-visible,
     animation: none;
   }
 }
+
+/* --- Vacatureaankondiging (homepage, instellingen in assets/js/vacature.js) --- */
+.vacature-banner {
+  background: var(--color-accent-dark);
+  color: #fff;
+  padding: 1.75rem 0;
+}
+
+.vacature-banner-inner {
+  display: flex;
+  align-items: center;
+  gap: 2.25rem;
+}
+
+.vacature-banner-copy {
+  flex: 1;
+  min-width: 0;
+}
+
+.vacature-banner h2 {
+  color: inherit;
+  font-size: 28px;
+  line-height: 1.25;
+  margin-bottom: 0.4rem;
+  text-wrap: balance;
+}
+
+.vacature-banner p {
+  margin-bottom: 0.6rem;
+}
+
+.vacature-banner-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.15rem 1.75rem;
+  list-style: none;
+  font-weight: 700;
+}
+
+.vacature-banner-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+  flex-shrink: 0;
+}
+
+.vacature-banner-btn {
+  background: #fff;
+  color: var(--color-accent-dark);
+}
+
+.vacature-banner-btn:hover {
+  background: var(--color-nav);
+  color: #fff;
+}
+
+.vacature-banner-mail,
+.vacature-banner-mail:hover {
+  color: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.vacature-banner a:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}
+
+.vacature-banner-photo {
+  display: block;
+  flex-shrink: 0;
+  width: 180px;
+  height: auto;
+}
+
+/* Variant: kaart */
+.vacature-banner-kaart {
+  background: var(--color-bg);
+  color: var(--color-text);
+  padding: 2rem 0;
+}
+
+.vacature-banner-kaart .vacature-banner-inner {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  padding-right: 2.25rem;
+}
+
+.vacature-banner-kaart .vacature-banner-photo {
+  width: 250px;
+  height: 190px;
+  object-fit: cover;
+}
+
+.vacature-banner-kaart h2,
+.vacature-banner-kaart .vacature-banner-mail {
+  color: var(--color-accent-dark);
+}
+
+.vacature-banner-kaart .vacature-banner-btn {
+  background: var(--color-accent-dark);
+  color: #fff;
+}
+
+.vacature-banner-kaart .vacature-banner-btn:hover {
+  background: var(--color-nav);
+}
+
+/* Variant: balk */
+.vacature-banner-balk {
+  background: var(--color-nav);
+  padding: 1rem 0;
+}
+
+.vacature-banner-balk h2 {
+  font-size: 20px;
+  margin-bottom: 0.1rem;
+}
+
+.vacature-banner-balk .vacature-banner-facts {
+  font-weight: 400;
+}
+
+.vacature-banner-balk .vacature-banner-btn {
+  color: var(--color-nav);
+  padding: 0.5rem 1.5rem;
+}
+
+.vacature-banner-balk .vacature-banner-btn:hover {
+  background: var(--color-accent-dark);
+  color: #fff;
+}
+
+@media (max-width: 900px) {
+  .vacature-banner-inner {
+    flex-wrap: wrap;
+    gap: 1rem 1.25rem;
+  }
+
+  .vacature-banner h2 {
+    font-size: 22px;
+  }
+
+  .vacature-banner-photo {
+    width: 110px;
+  }
+
+  .vacature-banner-foto .vacature-banner-copy {
+    flex-basis: 180px;
+  }
+
+  .vacature-banner-foto .vacature-banner-actions,
+  .vacature-banner-kaart .vacature-banner-actions {
+    flex-basis: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 0.75rem 1.25rem;
+  }
+
+  .vacature-banner .btn {
+    width: auto;
+  }
+
+  .vacature-banner-kaart .vacature-banner-inner {
+    padding: 0 0 1.5rem;
+  }
+
+  .vacature-banner-kaart .vacature-banner-photo {
+    width: 100%;
+    height: 150px;
+    object-position: center 30%;
+  }
+
+  .vacature-banner-kaart .vacature-banner-copy {
+    flex-basis: 100%;
+  }
+
+  .vacature-banner-kaart .vacature-banner-copy,
+  .vacature-banner-kaart .vacature-banner-actions {
+    padding: 0 1.5rem;
+  }
+
+  .vacature-banner-balk .vacature-banner-copy {
+    flex-basis: 260px;
+  }
+}
